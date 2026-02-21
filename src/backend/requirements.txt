@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+tensorflow
+pillow
+numpy
+pydantic
+pymongo
+python-multipart
